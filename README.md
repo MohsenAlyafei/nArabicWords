@@ -1,3 +1,22 @@
+> [!IMPORTANT]
+> **nArabicWords is now part of [Arqam](https://github.com/MohsenAlyafei/arqam).** The same Arabic grammar, with full
+> إعراب and tashkeel, 188 currencies, ordinals, Hijri and Gregorian dates, English, and words back to numbers. New work
+> happens there; this repository is kept for reference. Try it online at [arqampro.com](https://arqampro.com).
+
+```
+npm install arqam
+```
+
+| nArabicWords | Arqam |
+|---|---|
+| `nArabicWords(15000120)` | `arqam("15000120")` → خمسة عشر مليونًا ومائة وعشرون |
+| `nArabicWords(12, {feminine: "on"})` | `arqam("12", {majorGender: "1"})` → اثنتا عشرة |
+| `nArabicWords(302000, {legal: "on"})` | `arqam("302000", {legal: "full"})` → ثلاثمائة ألف وألفان |
+| `nArabicWords(12, {subject: [...]})` | `arqam.utils.count(12, {single: "سيارة", plural: "سيارات", gender: "feminine"})` → اثنتا عشرة سيارةً |
+| amounts | `arqam("2000", "SAR", {ierab: "nasb"})` → ألفي ريال سعودي |
+
+
+
 ![GitHub](https://img.shields.io/github/license/MohsenAlyafei/nArabicWords?style=plastic)
 ![GitHub repo size](https://img.shields.io/github/repo-size/MohsenAlyafei/nArabicWords)
 ![npm](https://img.shields.io/npm/v/narabicwords?color=g&style=plastic)
